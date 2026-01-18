@@ -1,5 +1,8 @@
 # 💫 About Me:
-im currebtly a student btech cse 8 semester at gna university i am a full stack developer mern stack
+🎓 Currently pursuing B.Tech in Computer Science & Engineering at GNA University
+💻 Full-Stack Web Developer specializing in the MERN stack (MongoDB, Express.js, React.js, Node.js)
+🚀 Passionate about building scalable, user-friendly, and real-world web applications
+📚 Always learning new technologies and improving my problem-solving skills
 
 
 ## 🌐 Socials:
