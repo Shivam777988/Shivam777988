@@ -1,54 +1,121 @@
-# 💫 About Me:
-💼 **Software Engineer** at **Jaswik Technologies**
-🚀 **Full-Stack Developer** specializing in production-grade web platforms, scalable microservices, and AI-integrated systems[cite: 1]
-🤖 Building agentic workflows, multi-agent systems, and Retrieval-Augmented Generation (RAG) pipelines using **LangChain** & **LangGraph**[cite: 1]
-☁️ Experienced with containerization, cloud deployments, and messaging brokers (**Docker**, **Kubernetes**, **AWS ECS/EC2**, **Redis**, **RabbitMQ**)[cite: 1]
-🎓 B.Tech in Computer Science & Engineering from **GNA University**[cite: 1]
-
----
-
-## 🌐 Connect With Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivam-singh-6172ab249) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shivam777988) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivamkaushik26t@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/rajput777ng)
-
----
-
-# 💻 Tech Stack:
-
-**Languages & Core**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**Frontend Development**  
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Architecture**  
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-**AI & Agentic Systems**  
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-FF6F61?style=for-the-badge&logo=graphql&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-**Databases & Caching**  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-# 📊 GitHub Stats:
+<!-- Header Banner (Capsule Render) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivam777988&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="Shivam's GitHub Stats" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=210&section=header&text=Hi%2C%20I'm%20Shivam%20Singh%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Systems%20Engineer%20%7C%20Distributed%20Systems%20%26%20Edge%20AI&descAlignY=60&descSize=17" width="100%" />
 </p>
+
+<!-- Typing Animation (Readme Typing SVG) -->
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Shivam777988&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Microservices+%26+Multi-Tenant+Platforms;Building+GenAI%2C+RAG+%26+Real-Time+Computer+Vision+Pipelines;High-Throughput+Systems+with+TypeScript%2C+Next.js%2C+BullMQ+%26+Redis;Deploying+LLM+%26+ONNX+Edge+Workflows+on+AWS" alt="Typing SVG" />
+  </a>
 </p>
+
+<!-- Profile Views & Contact Badges -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam777988&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
+  <img src="https://komarev.com/ghpvc/?username=Shivam777988&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:shivamKaushik26t@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
 
+### 👨‍💻 About Me
+
+- 🔭 **Software Engineer @ Jaswik Technologies Solutions** — Engineering multi-tenant microservices, BullMQ/Redis async pipelines (-40% API latency), and GenAI/RAG workflows.
+- 🧠 **AI & Systems Focus** — Specializing in distributed backends, real-time WebSocket/Redis Pub-Sub streaming, LLM agents (LangChain/LangGraph), and Edge Computer Vision (ONNX Runtime, YOLOX).
+- 🎓 **Education** — B.Tech in Computer Science & Engineering, GNA University (2026).
+- 📍 **Location** — Punjab, India | 📫 **Reach me:** `shivamKaushik26t@gmail.com`
+
+---
+
+### 🚀 Featured Systems & Architecture
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛒 DBI Multi-Vendor Marketplace & AI Platform</h4>
+      <p>Enterprise multi-portal platform (Storefront, Partner Portal, Admin Governance) with automated KYC (DigiLocker, Tesseract OCR, Biometrics).</p>
+      <ul>
+        <li><b>Geospatial Engine:</b> Mapbox GL + Supercluster + Redis caching for sub-second spatial queries & road-distance routing.</li>
+        <li><b>Multimodal AI Assistant:</b> xAI Grok / OpenAI SDK, Sarvam AI (voice/vision), and dynamic document RAG streaming live business cards.</li>
+        <li><b>Payments & Infra:</b> Razorpay subscriptions/webhooks, automated GST PDF invoices (PDFKit), and Cloudflare R2 storage.</li>
+      </ul>
+      <p><code>Next.js 15</code> <code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code> <code>Redis</code> <code>Mapbox</code> <code>RAG</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>👁️ DBI Intelligence — Multi-Tenant Vision AI</h4>
+      <p>Unified 5 specialized Computer Vision products (Theft AI, SafeFall Health, CargoSense, Retail Footfall, AI Galla Guard) into a Turbo Monorepo.</p>
+      <ul>
+        <li><b>SaaS Isolation:</b> Granular entitlement engine (<code>productGate</code>) & centralized Company ➔ Site ➔ Camera registry.</li>
+        <li><b>Edge-to-Cloud Streaming:</b> Secure HMAC worker-lease engine for Python workers (YOLOX-Tiny & ByteTrack) + WebSocket Gateway & Redis Pub/Sub.</li>
+        <li><b>Reliability:</b> Dual-camera spatial correlation, polygon zone editors, and 100% pass rate across 400+ automated tests.</li>
+      </ul>
+      <p><code>Next.js 14</code> <code>Python</code> <code>ONNX Runtime</code> <code>YOLOX</code> <code>WebSockets</code> <code>Redis Pub/Sub</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack & Engineering Arsenal
+
+**Languages & Frontend**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,dart,react,nextjs,redux,tailwind,scss,html,css" />
+  </a>
+</p>
+
+**Backend, Messaging & Databases**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,redis,rabbitmq" />
+  </a>
+  <br/>
+  <img src="https://img.shields.io/badge/BullMQ-Queues-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/WebSockets-Real--Time-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Redis_Pub%2FSub-Streaming-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microservices-Distributed-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/RBAC_%26_JWT-Auth-10B981?style=flat-square" />
+</p>
+
+**AI / LLM, Computer Vision & Cloud DevOps**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,jest" />
+  </a>
+  <br/>
+  <img src="https://img.shields.io/badge/LangChain_%26_LangGraph-Agents-1C3C3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-Vector_Search-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenAI_%26_Mistral-SDKs-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-Edge_AI-005CED?style=flat-square" />
+  <img src="https://img.shields.io/badge/YOLOX_%26_ByteTrack-Vision-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Turborepo-Monorepo-EF4444?style=flat-square" />
+</p>
+
+---
+
+### 📊 GitHub Analytics & Streak
+
 <p align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=Shivam777988&icon=0&color=0" alt="Visitor Count" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Shivam777988&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Shivam777988&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shivam777988&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/Shivam777988">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam777988&theme=tokyo-night&hide_border=true&area=true" width="100%" />
   </a>
 </p>
